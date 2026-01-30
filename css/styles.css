@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fad0c4 100%);
+    padding: 20px;
+}
+
+.gif-wrapper {
+    margin-bottom: 0.5rem;
+}
+
+.gif-wrapper .gif-embed {
+    display: block;
+    border: none;
+}
+
+h1 {
+    color: #8b2942;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+}
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    transition: transform 0.15s ease;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+#yesBtn {
+    background: #2e7d32;
+    color: white;
+    padding: 14px 28px;
+    font-size: 1.25rem;
+    min-width: 120px;
+}
+
+#yesBtn:hover {
+    background: #1b5e20;
+}
+
+#noBtn {
+    background: #c41e3a;
+    color: white;
+    padding: 12px 24px;
+    font-size: 1rem;
+    position: relative;
+    margin-left: 0;
+    transition: margin-left 0.2s ease;
+}
+
+#noBtn:hover {
+    background: #a01830;
+}
+
